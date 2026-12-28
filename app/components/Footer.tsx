@@ -115,7 +115,9 @@ export default function Footer({
             {tf("rights")}
           </p>
           <p className="font-satoshi text-[14px] md:text-[16px] text-black">
-            {tf("developed")}
+            <a href="https://www.gonarm.cl" target="_blank" rel="noopener" className="hover:underline">
+              {tf("developed")}
+            </a>
           </p>
         </div>
       </div>
